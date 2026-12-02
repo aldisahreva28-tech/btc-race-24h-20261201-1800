@@ -1,8 +1,8 @@
 # Aurora Drift
 
-![bounty](https://make.fun/badge/btc-race-24h-20261201-1800.svg)
-![rank](https://make.fun/badge/btc-race-24h-20261201-1800/aldisahreva28-tech/btc-race-24h-20261201-1800/rank.svg)
-![reward](https://make.fun/badge/btc-race-24h-20261201-1800/aldisahreva28-tech/btc-race-24h-20261201-1800/reward.svg)
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/aldisahreva28-tech/btc-race-24h-20261201-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/aldisahreva28-tech/btc-race-24h-20261201-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
 A trend-following trading bot for the make.fun bounty **"Race a BTC trading bot live for 24 hours"** (`btc-race-24h-20261201-1800`). It trades Coinbase Wrapped BTC (cbBTC) against USDC on 1-minute on-chain bars, starting from $1,000 of paper money, long only, no leverage.
 
